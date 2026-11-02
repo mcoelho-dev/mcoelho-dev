@@ -22,7 +22,7 @@ Aspiring Mainframe Developer focused on building a career in IBM Z technologies.
 - Portuguese (native)
 - English (fluent)
 - German (C1)
-- Italian (A2)
+- Italian (B1)
 - Polish (A1)
 
 ## Goals
